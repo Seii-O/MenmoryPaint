@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cd6f021185a1f84982ff35b34faf129, type: 3}
+  m_Name: PAGE_MEMORY_DOOR
+  m_EditorClassIdentifier: 
+  pageId: PAGE_MEMORY_DOOR
+  displayName: "\u5B89\u5168\u51FA\u53E3\u88AB\u6253\u5F00"
+  description: "\u5B89\u5168\u95E8\u7531\u5185\u4FA7\u5F00\u542F\u7684\u75D5\u8FF9\u3002"
+  usageHint: "\u7528\u4E8E\u8BB0\u5FC6\u91CD\u7EC4\u7684\u7B2C\u4E8C\u6BB5\u4E8B\u4EF6\u3002"
+  category: 2
+  sourceSceneId: 
+  relatedPuzzleId: 
+  thumbnail: {fileID: 0}
+  placementSprite: {fileID: 0}
+  fallbackColor: {r: 0.38, g: 0.58, b: 0.48, a: 1}

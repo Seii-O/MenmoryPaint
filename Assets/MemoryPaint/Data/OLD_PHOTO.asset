@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cd6f021185a1f84982ff35b34faf129, type: 3}
+  m_Name: OLD_PHOTO
+  m_EditorClassIdentifier: 
+  pageId: OLD_PHOTO
+  displayName: "\u5929\u53F0\u65E7\u7167\u7247"
+  description: "\u5C71\u836F\u4E0E\u5C71\u8336\u6BD5\u4E1A\u524D\u7684\u5408\u5F71\u3002"
+  usageHint: "\u5728\u5929\u53F0\u6309 R \u8FDB\u884C\u6700\u7EC8\u7167\u7247\u5BF9\u7167\u3002"
+  category: 2
+  sourceSceneId: 
+  relatedPuzzleId: 
+  thumbnail: {fileID: 0}
+  placementSprite: {fileID: 0}
+  fallbackColor: {r: 0.68, g: 0.62, b: 0.5, a: 1}

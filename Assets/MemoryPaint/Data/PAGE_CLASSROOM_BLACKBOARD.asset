@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cd6f021185a1f84982ff35b34faf129, type: 3}
+  m_Name: PAGE_CLASSROOM_BLACKBOARD
+  m_EditorClassIdentifier: 
+  pageId: PAGE_CLASSROOM_BLACKBOARD
+  displayName: "\u9ED1\u677F\u573A\u666F\u62D3\u7247"
+  description: "\u4FDD\u7559\u8FC7\u53BB\u9ED1\u677F\u4E0A\u7684\u7C89\u7B14\u4FE1\u606F\u3002"
+  usageHint: "\u5728\u73B0\u5728\u7684\u9ED1\u677F\u4E0A\u8FDB\u884C\u65F6\u75D5\u53E0\u5370\u3002"
+  category: 0
+  sourceSceneId: 
+  relatedPuzzleId: 
+  thumbnail: {fileID: 0}
+  placementSprite: {fileID: 0}
+  fallbackColor: {r: 0.64, g: 0.52, b: 0.3, a: 1}

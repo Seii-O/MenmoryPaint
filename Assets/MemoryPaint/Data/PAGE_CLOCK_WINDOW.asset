@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cd6f021185a1f84982ff35b34faf129, type: 3}
+  m_Name: PAGE_CLOCK_WINDOW
+  m_EditorClassIdentifier: 
+  pageId: PAGE_CLOCK_WINDOW
+  displayName: "\u7A97\u6846\u573A\u666F\u62D3\u7247"
+  description: "\u5B8C\u6574\u89C2\u5BDF\u7A97\u4E0E\u5185\u90E8\u673A\u5173\u8F6E\u5ED3\u3002"
+  usageHint: "\u5BF9\u9F50\u5C01\u95ED\u7A97\u6237\uFF0C\u5EFA\u7ACB\u5C40\u90E8\u65F6\u95F4\u7A97\u53E3\u3002"
+  category: 0
+  sourceSceneId: 
+  relatedPuzzleId: 
+  thumbnail: {fileID: 0}
+  placementSprite: {fileID: 0}
+  fallbackColor: {r: 0.42, g: 0.62, b: 0.65, a: 1}
