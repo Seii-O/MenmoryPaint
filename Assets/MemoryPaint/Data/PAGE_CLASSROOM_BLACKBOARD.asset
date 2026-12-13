@@ -17,8 +17,8 @@ MonoBehaviour:
   description: "\u4FDD\u7559\u8FC7\u53BB\u9ED1\u677F\u4E0A\u7684\u7C89\u7B14\u4FE1\u606F\u3002"
   usageHint: "\u5728\u73B0\u5728\u7684\u9ED1\u677F\u4E0A\u8FDB\u884C\u65F6\u75D5\u53E0\u5370\u3002"
   category: 0
-  sourceSceneId: 
+  sourceSceneId: Level_01_Classroom
   relatedPuzzleId: 
-  thumbnail: {fileID: 0}
-  placementSprite: {fileID: 0}
+  thumbnail: {fileID: 21300000, guid: faf49acdea1efa043a47fab3f9789d28, type: 3}
+  placementSprite: {fileID: 21300000, guid: faf49acdea1efa043a47fab3f9789d28, type: 3}
   fallbackColor: {r: 0.64, g: 0.52, b: 0.3, a: 1}

@@ -17,7 +17,7 @@ MonoBehaviour:
   description: "\u5B89\u5168\u95E8\u7531\u5185\u4FA7\u5F00\u542F\u7684\u75D5\u8FF9\u3002"
   usageHint: "\u7528\u4E8E\u8BB0\u5FC6\u91CD\u7EC4\u7684\u7B2C\u4E8C\u6BB5\u4E8B\u4EF6\u3002"
   category: 2
-  sourceSceneId: 
+  sourceSceneId: Level_03_Rooftop
   relatedPuzzleId: 
   thumbnail: {fileID: 0}
   placementSprite: {fileID: 0}

@@ -9,6 +9,7 @@ namespace MemoryPaint
         public PageDefinition photo;
         public PlacementTarget target;
         public bool unlocked;
+        public GameObject requiredView;
         [SerializeField] private KeyCode compareKey = KeyCode.R;
 
         private void Update()
@@ -18,7 +19,9 @@ namespace MemoryPaint
 
         public void Begin()
         {
-            if (unlocked && target != null && !target.puzzleState.IsCompleted) placement.Begin(photo, target);
+            if (unlocked && gameMode.IsMode(GameMode.Explore) && target != null && target.IsAvailable
+                && (requiredView == null || requiredView.activeInHierarchy))
+                placement.Begin(photo, target);
         }
     }
 }

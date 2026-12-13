@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cd6f021185a1f84982ff35b34faf129, type: 3}
+  m_Name: PAGE_RELAY_SIGN
+  m_EditorClassIdentifier: 
+  pageId: PAGE_RELAY_SIGN
+  displayName: "\u9003\u751F\u6307\u793A\u62D3\u7247"
+  description: "\u62A4\u680F\u4E0B\u9762\u7684\u65B9\u5411\u6807\uFF0C\u6CBF\u6276\u624B\u6307\u5411\u51FA\u53E3\u3002"
+  usageHint: "\u95E8\u5411\u5916\u6253\u5F00\u540E\uFF0C\u56DE\u5230\u73B0\u5728\u3002\u5BF9\u51C6\u9732\u51FA\u7684\u7BAD\u5934\u4F4D\u7F6E\u3002"
+  category: 0
+  sourceSceneId: Level_03_Rooftop
+  relatedPuzzleId: 
+  thumbnail: {fileID: 21300000, guid: 4f7b771d57514be1a25c653f250fe839, type: 3}
+  placementSprite: {fileID: 21300000, guid: 4f7b771d57514be1a25c653f250fe839, type: 3}
+  fallbackColor: {r: 0.2, g: 0.42, b: 0.34, a: 1}

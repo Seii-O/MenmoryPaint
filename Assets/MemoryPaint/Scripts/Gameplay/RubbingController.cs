@@ -16,6 +16,12 @@ namespace MemoryPaint
         [SerializeField] private KeyCode closeKey = KeyCode.Escape;
         [SerializeField] private Image[] tracePoints;
         [SerializeField] private Text feedback;
+        [SerializeField] private Image rubbingPreview;
+        [SerializeField] private AudioClip traceAcceptedSound;
+        [SerializeField] private AudioClip traceRetrySound;
+        [SerializeField, Range(0f, 1f)] private float traceFeedbackVolume = .42f;
+        [SerializeField] private Sprite releasePointSprite;
+        [SerializeField] private Sprite restingPointSprite;
         [SerializeField] private Color pendingColor = new Color(.32f, .26f, .22f);
         [SerializeField] private Color nextColor = new Color(.98f, .72f, .35f);
         [SerializeField] private Color releaseColor = new Color(.53f, .91f, .66f);
@@ -25,7 +31,7 @@ namespace MemoryPaint
         [SerializeField, TextArea] private string holdingHint = "保持按住，等待亮点变绿";
         [SerializeField, TextArea] private string releaseHint = "现在松开！";
         [SerializeField, TextArea] private string retryHint = "时机不对或移出了亮点，请重试当前点";
-        [SerializeField, TextArea] private string invalidRouteHint = "拓印路线未配置，按 Esc 返回";
+        [SerializeField, TextArea] private string invalidRouteHint = "拓印路线未配置，按 {0} 返回";
 
         private RubbingTarget target;
         private int pointIndex;
@@ -52,7 +58,8 @@ namespace MemoryPaint
 
         public void Begin(RubbingTarget value)
         {
-            if (value == null || value.rewardPage == null || inventory.Has(value.rewardPage)
+            if (value == null || value.rewardPage == null || value.gameObject.scene != gameObject.scene
+                || !value.rewardPage.IsFromScene(gameObject.scene.name) || inventory.Has(value.rewardPage)
                 || !gameMode.IsMode(GameMode.Explore)) return;
 
             target = value;
@@ -60,6 +67,13 @@ namespace MemoryPaint
             holding = false;
             routeValid = HasValidRoute();
             panel.SetActive(true);
+            if (rubbingPreview != null)
+            {
+                rubbingPreview.sprite = value.sceneArtwork != null
+                    ? value.sceneArtwork.sprite
+                    : value.rewardPage.placementSprite ?? value.rewardPage.thumbnail;
+                rubbingPreview.enabled = rubbingPreview.sprite != null;
+            }
             gameMode.SetMode(GameMode.Rubbing);
             title.text = string.Format(titleFormat, value.rewardPage.displayName);
             foreach (var point in tracePoints)
@@ -71,7 +85,7 @@ namespace MemoryPaint
             SetFill(0f);
             if (!routeValid)
             {
-                feedback.text = invalidRouteHint;
+                feedback.text = string.Format(invalidRouteHint, closeKey == KeyCode.Escape ? "ESC" : closeKey.ToString());
                 return;
             }
             foreach (int index in target.traceOrder) tracePoints[index].gameObject.SetActive(true);
@@ -96,6 +110,7 @@ namespace MemoryPaint
             if (target == null || !routeValid || e.button != PointerEventData.InputButton.Left) return;
             pointerCamera = e.pressEventCamera;
             if (!IsOverPoint(e.position)) return;
+            if (ActivePoint.TryGetComponent(out InteractionSound sound)) sound.Play();
             holding = true;
             holdStart = Time.unscaledTime;
             feedback.text = holdingHint;
@@ -103,7 +118,7 @@ namespace MemoryPaint
 
         public void OnPointerUp(PointerEventData e)
         {
-            if (!holding || e.button != PointerEventData.InputButton.Left) return;
+            if (!holding || !gameMode.IsMode(GameMode.Rubbing) || e.button != PointerEventData.InputButton.Left) return;
             holding = false;
             float elapsed = Time.unscaledTime - holdStart;
             if (!IsOverPoint(e.position) || elapsed < target.holdDuration
@@ -116,6 +131,7 @@ namespace MemoryPaint
             pointIndex++;
             if (pointIndex < target.traceOrder.Length)
             {
+                SceneAudio.PlayEffect(traceAcceptedSound, traceFeedbackVolume);
                 ShowNextPoint();
                 return;
             }
@@ -128,6 +144,12 @@ namespace MemoryPaint
         private void Update()
         {
             if (target == null) return;
+            if (!gameMode.IsMode(GameMode.Rubbing))
+            {
+                if (holding) RetryPoint();
+                return;
+            }
+            if (gameMode.ChangedFrame == Time.frameCount) return;
             if (Input.GetKeyDown(closeKey))
             {
                 Close();
@@ -143,6 +165,8 @@ namespace MemoryPaint
             }
             bool canRelease = elapsed >= target.holdDuration;
             ActivePoint.color = canRelease ? releaseColor : nextColor;
+            var stateSprite = canRelease && releasePointSprite != null ? releasePointSprite : restingPointSprite;
+            if (stateSprite != null) ActivePoint.sprite = stateSprite;
             feedback.text = canRelease ? releaseHint : holdingHint;
             SetFill(canRelease ? 1f - (elapsed - target.holdDuration) / target.releaseWindow
                                : elapsed / target.holdDuration);
@@ -154,6 +178,7 @@ namespace MemoryPaint
         private void ShowNextPoint()
         {
             ActivePoint.color = nextColor;
+            if (restingPointSprite != null) ActivePoint.sprite = restingPointSprite;
             SetFill(0f);
             feedback.text = string.Format(nextHint, pointIndex + 1, target.traceOrder.Length);
         }
@@ -161,7 +186,9 @@ namespace MemoryPaint
         private void RetryPoint()
         {
             holding = false;
+            SceneAudio.PlayEffect(traceRetrySound, traceFeedbackVolume);
             ActivePoint.color = nextColor;
+            if (restingPointSprite != null) ActivePoint.sprite = restingPointSprite;
             feedback.text = retryHint;
             SetFill(0f);
         }

@@ -1,8 +1,10 @@
-# 《错时相册》可复用程序组件 Demo
+# 《未完成的画册》Unity 白盒
 
 此目录包含一套基于 Unity 2022.3、UGUI 与旧输入接口的可复用解谜框架，以及由该框架搭建的三个可运行关卡。
 
 ## 运行
+
+发布版本由 `MainMenu.unity` 启动。开始游戏进入教室并重置本次进度，继续游戏读取单一继续档。没有存档时继续按钮停用。
 
 打开以下任一场景并进入 Play Mode：
 
@@ -10,16 +12,19 @@
 - `Scenes/Level_02_ClockTower.unity`
 - `Scenes/Level_03_Rooftop.unity`
 
-保存的场景可以直接编辑。展开 Hierarchy 中的 `UI_Root`，即可调整背景、热点、画册及册页槽位、拓印、摆放预览和锚点。选中默认隐藏的面板，在 Inspector 顶部勾选激活即可预览。预览后取消勾选再保存，避免面板在开局时遮住探索界面。
+从教室开始，可沿钟楼侧门、维修平台和天台楼梯走通三章。三个场景也可以单独运行。调试用的章节跳转在 `UI_Root / HUD_Footer / DemoNavigation`，默认隐藏。
 
-`LevelRoot` 上可编辑画册绑定、时间状态和布局，子对象上可编辑谜题完成事件、推进条件和反馈文案。密码面板的 `PasswordPuzzle` 保存答案，天台记忆面板的 `MemoryPuzzleController` 保存正确顺序。`Data` 中的册页资源可在 Inspector 修改名称、描述和图片。
+## 编辑场景
 
-- 在 `UI_Root / SceneBackground / SceneContent` 下调整热点位置、尺寸、图片和按钮事件。给 `LevelRoot / TimeStateController` 的 Present Objects 和 Past Objects 指定场景对象，即可按时间切换对象显隐。
-- 在 `UI_Root / MemoryPanel` 下编辑三张册页按钮和槽位。册页按钮的 On Click 指定 `Select(PageDefinition)` 及其册页，槽位按钮的 On Click 指定 `Place(int)` 及从 0 开始的槽位编号。答案顺序和操作提示在面板的控制器上设置。
+- 在 `UI_Root / SceneBackground` 下展开固定视角，调整热点、线索、门、接缝和出口。选中隐藏视角后，可在编辑态临时激活预览。
+- `LevelRoot` 下的 `SpatialViewNavigator` 保存初始视角和视角列表。按钮的 On Click 决定点门或楼梯会前往哪个视角。
+- 接缝上的 `PassagePlacementTarget` 可调册页两端的偏移、朝向、吸附容差、反接权限和可连接的目的地。`SpatialPassage` 管理入口、连廊内部、错误尽头和返回路线。
+- `LevelRoot / 跨时间接力` 上的 `RooftopRelay` 可调限时（默认 18 秒）、倒计时文案、钟声事件、门状态、失败复位和结局顺序。照片的 `PlacementTarget` 可调整主锚点和第二处扶手影子锚点。
+- `LevelRoot` 的 `BookController` 管理册页和落点绑定。过去、现在和布局 A/B 的对象显隐分别由 `TimeStateController` 和 `LayoutSwitchController` 管理。册页名称、描述和图片位于 `Data`。
 - 在 `RubbingPanel` 下调整 `TracePoint_0` 到 `TracePoint_5` 的位置和点击范围。热点的 `RubbingTarget` 提供点位顺序、按住时长和松手窗口。
 - 编辑 `PlacedPage` 的 Rect Transform 与 Image 可调整摆放起点和默认外观。锚点的 `PlacementTarget` 可调整起始偏角、目标时间、位置和角度容差。
 
-`Memory Paint > Build Complete Demo` 只用于创建缺失场景或迁移旧场景。已有可编辑层级的关卡会被跳过。
+当前场景已编排并保存。`Memory Paint > Author Spatial Chapters` 可迁移旧场景，已有编排的关卡会被跳过。进入任一关的 Play Mode 后，`Memory Paint > Test Spatial Chapters (Play Mode)` 可以回归检查分支通行、短廊复用及天台超时重试。该检查直接授予测试册页并对齐目标，供验证流程连接。
 
 ## 操作
 
@@ -28,9 +33,10 @@
 - WASD：平移册页或旧照片
 - 拓印时按住当前亮点，变绿后松开。提前松开、超时或移出范围要重试当前点。
 - 摆放时鼠标左键拖动旋转，按住左 Shift 微调位置和角度。
-- F：钟楼布局 A / B 切换
+- F：钟楼和天台的布局 A / B 切换
 - R：天台旧照片对照
-- Esc：关闭画册、拓印、密码或记忆面板，也可取消摆放
+- ESC：取消当前摆放或关闭画册、拓印、密码和记忆面板。探索时打开暂停菜单，再按一次继续游戏。
+- Esc：打开暂停菜单，再按 Esc 或点击「继续游戏」返回原来的画面。点击「返回主菜单」会保存当前关卡、册页及已完成的谜题和线索。下次继续从该关卡入口恢复。正在摆放的拓片和未完成的倒计时会重新开始。两个菜单的「退出游戏」直接退出。
 
 ## 组件边界
 
@@ -44,6 +50,7 @@
 - `LayoutSwitchController`：钟楼空间布局
 - `MemoryPuzzleController`：三段记忆排序
 - `PasswordPuzzle`：可配置密码锁
-- `GameProgressManager`：仅记录本次 Play Mode 的进度。切换关卡会保留册页与谜题状态，退出 Play Mode 后重新开始。
+- `GameProgressManager`：管理跨关卡进度。暂停菜单返回主菜单时写入继续档。
+- `MainMenuController` 与 `PauseMenuController`：现有菜单画面及按钮绑定。主菜单位于 MainMenu 的 Canvas 下，关卡的暂停面板位于 `UI_Root / PauseMenu`。
 
 具体规则在组件中实现；册页、关卡颜色、文字与关联目标保存在 ScriptableObject 或场景配置中。

@@ -38,6 +38,7 @@ namespace MemoryPaint.Editor
             BuildScene("Level_03_Rooftop", rooftop);
             EditorBuildSettings.scenes = new[]
             {
+                new EditorBuildSettingsScene(Scenes + "/MainMenu.unity", true),
                 new EditorBuildSettingsScene(Scenes + "/Level_01_Classroom.unity", true),
                 new EditorBuildSettingsScene(Scenes + "/Level_02_ClockTower.unity", true),
                 new EditorBuildSettingsScene(Scenes + "/Level_03_Rooftop.unity", true)

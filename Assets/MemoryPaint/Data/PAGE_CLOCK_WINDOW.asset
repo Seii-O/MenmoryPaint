@@ -17,8 +17,8 @@ MonoBehaviour:
   description: "\u5B8C\u6574\u89C2\u5BDF\u7A97\u4E0E\u5185\u90E8\u673A\u5173\u8F6E\u5ED3\u3002"
   usageHint: "\u5BF9\u9F50\u5C01\u95ED\u7A97\u6237\uFF0C\u5EFA\u7ACB\u5C40\u90E8\u65F6\u95F4\u7A97\u53E3\u3002"
   category: 0
-  sourceSceneId: 
+  sourceSceneId: Level_02_ClockTower
   relatedPuzzleId: 
-  thumbnail: {fileID: 0}
-  placementSprite: {fileID: 0}
+  thumbnail: {fileID: 21300000, guid: dffe88c3d079436499c37c534152d6e5, type: 3}
+  placementSprite: {fileID: 21300000, guid: dffe88c3d079436499c37c534152d6e5, type: 3}
   fallbackColor: {r: 0.42, g: 0.62, b: 0.65, a: 1}

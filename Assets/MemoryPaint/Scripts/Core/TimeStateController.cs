@@ -22,6 +22,8 @@ namespace MemoryPaint
         [SerializeField] private GameObject[] pastObjects = new GameObject[0];
 
         public TimeState CurrentState => currentState;
+        public KeyCode ToggleKey => toggleKey;
+        public string LabelFor(TimeState state) => state == TimeState.Present ? presentLabel : pastLabel;
         public event Action<TimeState> StateChanged;
 
         public void Configure(GameModeController mode, Graphic background, Text label, Color present, Color past)
@@ -50,7 +52,7 @@ namespace MemoryPaint
         {
             if (sceneBackground != null) sceneBackground.color = currentState == TimeState.Present ? presentColor : pastColor;
             bool isPresent = currentState == TimeState.Present;
-            if (stateLabel != null) stateLabel.text = isPresent ? presentLabel : pastLabel;
+            if (stateLabel != null) stateLabel.text = LabelFor(currentState);
             foreach (var item in presentObjects)
                 if (item != null) item.SetActive(isPresent);
             foreach (var item in pastObjects)

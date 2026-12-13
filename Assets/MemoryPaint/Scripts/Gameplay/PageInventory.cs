@@ -8,6 +8,8 @@ namespace MemoryPaint
     public sealed class PageInventory : MonoBehaviour
     {
         [SerializeField] private List<PageDefinition> knownPages = new List<PageDefinition>();
+        [Tooltip("为空时，所有新拓片都会触发 On Page Acquired。")]
+        [SerializeField] private List<PageDefinition> reactionPages = new List<PageDefinition>();
         public event Action<PageDefinition> PageAcquired;
         [SerializeField] private UnityEvent onPageAcquired = new UnityEvent();
         public UnityEvent OnPageAcquired => onPageAcquired;
@@ -29,7 +31,8 @@ namespace MemoryPaint
             if (!alreadyHad)
             {
                 PageAcquired?.Invoke(page);
-                onPageAcquired.Invoke();
+                if (reactionPages.Count == 0 || reactionPages.Contains(page))
+                    onPageAcquired.Invoke();
             }
         }
     }

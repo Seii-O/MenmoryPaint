@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/MemoryPaint/Scenes/MainMenu.unity
+    guid: 82c750bd31ef827468a0b8a6b5aafd85
+  - enabled: 1
     path: Assets/MemoryPaint/Scenes/Level_01_Classroom.unity
     guid: 1b6e2b9e3b32ece44815b591449bdfdc
   - enabled: 1

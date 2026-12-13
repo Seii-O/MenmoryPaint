@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cd6f021185a1f84982ff35b34faf129, type: 3}
+  m_Name: PAGE_SPATIAL_SERVICE
+  m_EditorClassIdentifier: 
+  pageId: PAGE_SPATIAL_SERVICE
+  displayName: "\u949F\u697C\u77ED\u5ECA"
+  description: "\u540C\u4E00\u6BB5\u77ED\u5ECA\u80FD\u5728\u4E0D\u540C\u4F4D\u7F6E\u63A5\u901A\u3002"
+  usageHint: "\u5148\u63A5\u7EF4\u4FEE\u5E73\u53F0\uFF0C\u518D\u63A5\u68C0\u4FEE\u53E3\u4E0E\u5929\u53F0\u697C\u68AF\u3002"
+  category: 3
+  sourceSceneId: Level_02_ClockTower
+  relatedPuzzleId: 
+  thumbnail: {fileID: 21300000, guid: fca44081863b4bc7a1f7d480a8aef028, type: 3}
+  placementSprite: {fileID: 21300000, guid: fca44081863b4bc7a1f7d480a8aef028, type: 3}
+  fallbackColor: {r: 0.2, g: 0.42, b: 0.34, a: 1}

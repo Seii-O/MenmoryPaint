@@ -44,6 +44,7 @@ namespace MemoryPaint
 
         private void Update()
         {
+            if (!gameMode.IsMode(GameMode.Memory) || gameMode.ChangedFrame == Time.frameCount) return;
             if (Input.GetKeyDown(submitKey)) Submit();
             else if (Input.GetKeyDown(closeKey) && gameMode.IsMode(GameMode.Memory)) Close();
         }

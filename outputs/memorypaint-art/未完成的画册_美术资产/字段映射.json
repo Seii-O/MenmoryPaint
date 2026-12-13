@@ -1,0 +1,866 @@
+[
+  {
+    "file": "PNG/04_通用UI/Keycap__空白.png",
+    "whitebox": "Keycap__空白",
+    "unity": "快捷键文本背景",
+    "spec": "96 × 96",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/04_通用UI/CoverageFill.png",
+    "whitebox": "CoverageFill",
+    "unity": "RubbingPanel/CoverageTrack/CoverageFill",
+    "spec": "720 × 48",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/04_通用UI/HUD_Footer.png",
+    "whitebox": "HUD_Footer",
+    "unity": "UI_Root/HUD_Footer",
+    "spec": "1920 × 115",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/04_通用UI/PasswordPanel.png",
+    "whitebox": "PasswordPanel",
+    "unity": "UI_Root/PasswordPanel",
+    "spec": "768 × 512",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/04_通用UI/ClockDial__指针.png",
+    "whitebox": "ClockDial__指针",
+    "unity": "ClockDial",
+    "spec": "256 × 256",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/04_通用UI/检修口盖板__关闭.png",
+    "whitebox": "检修口盖板__关闭",
+    "unity": "PUZ_SPATIAL_HATCH",
+    "spec": "768 × 512",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/04_通用UI/PlacementTargetGuide.png",
+    "whitebox": "PlacementTargetGuide",
+    "unity": "UI_Root/PlacementTargetGuide",
+    "spec": "1024 × 768",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/04_通用UI/出口接缝__错误.png",
+    "whitebox": "出口接缝__错误",
+    "unity": "SpatialPassage.blockedExitVisual",
+    "spec": "128 × 128",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/04_通用UI/门向外打开__高亮.png",
+    "whitebox": "门向外打开__高亮",
+    "unity": "RooftopRelay.endingHighlights[0]",
+    "spec": "512 × 512",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/04_通用UI/指示显露__高亮.png",
+    "whitebox": "指示显露__高亮",
+    "unity": "RooftopRelay.endingHighlights[1]",
+    "spec": "256 × 256",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/04_通用UI/山药抵达安全区__高亮.png",
+    "whitebox": "山药抵达安全区__高亮",
+    "unity": "RooftopRelay.endingHighlights[2]",
+    "spec": "512 × 256",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/04_通用UI/扶手影子.png",
+    "whitebox": "扶手影子",
+    "unity": "旧照片 · 门框主锚点",
+    "spec": "1024 × 768",
+    "kind": "透明图层",
+    "source": "反馈补充 362 × 362"
+  },
+  {
+    "file": "PNG/01_教室/教室 · 北楼三层__过去.png",
+    "whitebox": "教室 · 北楼三层",
+    "unity": "UI_Root/SceneBackground/教室 · 北楼三层",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "教室_场景组 836 × 471"
+  },
+  {
+    "file": "PNG/01_教室/教室 · 北楼三层__现在.png",
+    "whitebox": "教室 · 北楼三层",
+    "unity": "UI_Root/SceneBackground/教室 · 北楼三层",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "教室_场景组 836 × 471"
+  },
+  {
+    "file": "PNG/01_教室/三楼断廊__过去.png",
+    "whitebox": "三楼断廊",
+    "unity": "UI_Root/SceneBackground/三楼断廊",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "教室_场景组 836 × 470"
+  },
+  {
+    "file": "PNG/01_教室/三楼断廊__现在.png",
+    "whitebox": "三楼断廊",
+    "unity": "UI_Root/SceneBackground/三楼断廊",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "教室_场景组 836 × 470"
+  },
+  {
+    "file": "PNG/02_钟楼/钟楼 · 主机室__过去.png",
+    "whitebox": "钟楼 · 主机室",
+    "unity": "UI_Root/SceneBackground/钟楼 · 主机室",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "钟楼_场景组 836 × 471"
+  },
+  {
+    "file": "PNG/02_钟楼/钟楼 · 主机室__现在.png",
+    "whitebox": "钟楼 · 主机室",
+    "unity": "UI_Root/SceneBackground/钟楼 · 主机室",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "钟楼_场景组 836 × 471"
+  },
+  {
+    "file": "PNG/02_钟楼/钟楼外观__过去.png",
+    "whitebox": "钟楼外观",
+    "unity": "UI_Root/SceneBackground/钟楼外观",
+    "spec": "1920 × 1080",
+    "kind": "概念过场",
+    "source": "钟楼_场景组 836 × 470"
+  },
+  {
+    "file": "PNG/02_钟楼/钟楼外观__现在.png",
+    "whitebox": "钟楼外观",
+    "unity": "UI_Root/SceneBackground/钟楼外观",
+    "spec": "1920 × 1080",
+    "kind": "概念过场",
+    "source": "钟楼_场景组 836 × 470"
+  },
+  {
+    "file": "PNG/03_天台/最后的天台__过去.png",
+    "whitebox": "最后的天台",
+    "unity": "UI_Root/SceneBackground/最后的天台",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "天台_场景组 836 × 471"
+  },
+  {
+    "file": "PNG/03_天台/最后的天台__现在.png",
+    "whitebox": "最后的天台",
+    "unity": "UI_Root/SceneBackground/最后的天台",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "天台_场景组 836 × 471"
+  },
+  {
+    "file": "PNG/03_天台/扶手尽头 · 观察位__过去.png",
+    "whitebox": "扶手尽头 · 观察位",
+    "unity": "UI_Root/SceneBackground/扶手尽头 · 观察位",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "天台_场景组 836 × 470"
+  },
+  {
+    "file": "PNG/03_天台/扶手尽头 · 观察位__现在.png",
+    "whitebox": "扶手尽头 · 观察位",
+    "unity": "UI_Root/SceneBackground/扶手尽头 · 观察位",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "天台_场景组 836 × 470"
+  },
+  {
+    "file": "PNG/01_教室/楼梯平台__现在.png",
+    "whitebox": "楼梯平台",
+    "unity": "UI_Root/SceneBackground/楼梯平台",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_路线场景 512 × 512"
+  },
+  {
+    "file": "PNG/01_教室/旧直廊__过去.png",
+    "whitebox": "旧直廊",
+    "unity": "UI_Root/SceneBackground/旧直廊",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_路线场景 512 × 512"
+  },
+  {
+    "file": "PNG/01_教室/旧转角连廊__过去.png",
+    "whitebox": "旧转角连廊",
+    "unity": "UI_Root/SceneBackground/旧转角连廊",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_路线场景 512 × 512"
+  },
+  {
+    "file": "PNG/01_教室/拼接出的连廊__现在.png",
+    "whitebox": "拼接出的连廊",
+    "unity": "UI_Root/SceneBackground/拼接出的连廊",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_路线场景 512 × 512"
+  },
+  {
+    "file": "PNG/01_教室/封死的窗台__现在.png",
+    "whitebox": "封死的窗台",
+    "unity": "UI_Root/SceneBackground/封死的窗台",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_路线场景 512 × 512"
+  },
+  {
+    "file": "PNG/01_教室/钟楼侧门__现在.png",
+    "whitebox": "钟楼侧门",
+    "unity": "UI_Root/SceneBackground/钟楼侧门",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_路线场景 512 × 512"
+  },
+  {
+    "file": "PNG/02_钟楼/维修断口__现在.png",
+    "whitebox": "维修断口",
+    "unity": "UI_Root/SceneBackground/维修断口",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_维修路线 512 × 512"
+  },
+  {
+    "file": "PNG/02_钟楼/短廊 · 第一处落位__现在.png",
+    "whitebox": "短廊 · 第一处落位",
+    "unity": "UI_Root/SceneBackground/短廊 · 第一处落位",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_维修路线 512 × 512"
+  },
+  {
+    "file": "PNG/02_钟楼/维修平台__现在.png",
+    "whitebox": "维修平台",
+    "unity": "UI_Root/SceneBackground/维修平台",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_维修路线 512 × 512"
+  },
+  {
+    "file": "PNG/02_钟楼/下方检修口__现在.png",
+    "whitebox": "下方检修口",
+    "unity": "UI_Root/SceneBackground/下方检修口",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_维修路线 512 × 512"
+  },
+  {
+    "file": "PNG/02_钟楼/短廊 · 第二处落位__现在.png",
+    "whitebox": "短廊 · 第二处落位",
+    "unity": "UI_Root/SceneBackground/短廊 · 第二处落位",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_维修路线 512 × 512"
+  },
+  {
+    "file": "PNG/02_钟楼/天台楼梯__现在.png",
+    "whitebox": "天台楼梯",
+    "unity": "UI_Root/SceneBackground/天台楼梯",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "补充_维修路线 512 × 512"
+  },
+  {
+    "file": "PNG/05_参考过场/校门__过去.png",
+    "whitebox": "校门",
+    "unity": "UI_Root/SceneBackground/校门",
+    "spec": "1920 × 1080",
+    "kind": "概念过场",
+    "source": "补充_校门前后 836 × 941"
+  },
+  {
+    "file": "PNG/05_参考过场/校门__现在.png",
+    "whitebox": "校门",
+    "unity": "UI_Root/SceneBackground/校门",
+    "spec": "1920 × 1080",
+    "kind": "概念过场",
+    "source": "补充_校门前后 836 × 941"
+  },
+  {
+    "file": "PNG/03_天台/接出的护栏步道__过去参考.png",
+    "whitebox": "接出的护栏步道",
+    "unity": "UI_Root/SceneBackground/接出的护栏步道",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "步道_开门状态 836 × 471"
+  },
+  {
+    "file": "PNG/03_天台/接出的护栏步道__现在.png",
+    "whitebox": "接出的护栏步道",
+    "unity": "UI_Root/SceneBackground/接出的护栏步道",
+    "spec": "1920 × 1080",
+    "kind": "底图",
+    "source": "步道_开门状态 835 × 471"
+  },
+  {
+    "file": "PNG/03_天台/最后的天台__安全门关闭.png",
+    "whitebox": "最后的天台",
+    "unity": "UI_Root/SceneBackground/最后的天台",
+    "spec": "1920 × 1080",
+    "kind": "状态背景",
+    "source": "步道_开门状态 836 × 470"
+  },
+  {
+    "file": "PNG/03_天台/最后的天台__安全门向外打开.png",
+    "whitebox": "最后的天台",
+    "unity": "UI_Root/SceneBackground/最后的天台",
+    "spec": "1920 × 1080",
+    "kind": "状态背景",
+    "source": "步道_开门状态 835 × 470"
+  },
+  {
+    "file": "PNG/04_通用UI/调查.png",
+    "whitebox": "调查",
+    "unity": "调查热点",
+    "spec": "128 × 128",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 305"
+  },
+  {
+    "file": "PNG/04_通用UI/拓印.png",
+    "whitebox": "拓印",
+    "unity": "RubbingTarget",
+    "spec": "128 × 128",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 305"
+  },
+  {
+    "file": "PNG/04_通用UI/通行.png",
+    "whitebox": "通行",
+    "unity": "SpatialPassage",
+    "spec": "128 × 128",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 305"
+  },
+  {
+    "file": "PNG/04_通用UI/返回.png",
+    "whitebox": "返回",
+    "unity": "场景返回按钮",
+    "spec": "128 × 128",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 305"
+  },
+  {
+    "file": "PNG/04_通用UI/Locked.png",
+    "whitebox": "Locked",
+    "unity": "BookPanel/PageList/Locked",
+    "spec": "128 × 128",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 313"
+  },
+  {
+    "file": "PNG/04_通用UI/画册.png",
+    "whitebox": "画册",
+    "unity": "Button_画册 E",
+    "spec": "320 × 112",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 313"
+  },
+  {
+    "file": "PNG/04_通用UI/clockLabel.png",
+    "whitebox": "clockLabel",
+    "unity": "RooftopRelay.clockLabel",
+    "spec": "384 × 128",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 313"
+  },
+  {
+    "file": "PNG/04_通用UI/旧照片入口.png",
+    "whitebox": "旧照片入口",
+    "unity": "PhotoCompareTrigger",
+    "spec": "256 × 192",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 313"
+  },
+  {
+    "file": "PNG/04_通用UI/Time__过去.png",
+    "whitebox": "Time__过去",
+    "unity": "HUD_Header/Time",
+    "spec": "320 × 96",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 201"
+  },
+  {
+    "file": "PNG/04_通用UI/Time__现在.png",
+    "whitebox": "Time__现在",
+    "unity": "HUD_Header/Time",
+    "spec": "320 × 96",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 201"
+  },
+  {
+    "file": "PNG/04_通用UI/LayoutLabel__布局A.png",
+    "whitebox": "LayoutLabel__布局A",
+    "unity": "LayoutSwitchController.label",
+    "spec": "256 × 96",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 201"
+  },
+  {
+    "file": "PNG/04_通用UI/LayoutLabel__布局B.png",
+    "whitebox": "LayoutLabel__布局B",
+    "unity": "LayoutSwitchController.label",
+    "spec": "256 × 96",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 201"
+  },
+  {
+    "file": "PNG/04_通用UI/TracePoint__按住.png",
+    "whitebox": "TracePoint__按住",
+    "unity": "RubbingPanel/TracePoint_0..5",
+    "spec": "96 × 96",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 267"
+  },
+  {
+    "file": "PNG/04_通用UI/TracePoint__可松手.png",
+    "whitebox": "TracePoint__可松手",
+    "unity": "RubbingPanel/TracePoint_0..5",
+    "spec": "96 × 96",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 267"
+  },
+  {
+    "file": "PNG/04_通用UI/入口接缝.png",
+    "whitebox": "入口接缝",
+    "unity": "SpatialPassage.entranceHotspot",
+    "spec": "128 × 128",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 267"
+  },
+  {
+    "file": "PNG/04_通用UI/AlignmentMark.png",
+    "whitebox": "AlignmentMark",
+    "unity": "PlacementTargetGuide/AlignmentMark",
+    "spec": "128 × 128",
+    "kind": "透明图层",
+    "source": "通用UI_贴纸图集 362 × 267"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_CLASSROOM_BLACKBOARD__placementSprite.png",
+    "whitebox": "PAGE_CLASSROOM_BLACKBOARD",
+    "unity": "Data/PAGE_CLASSROOM_BLACKBOARD.asset → placementSprite",
+    "spec": "1024 × 768",
+    "kind": "册页",
+    "source": "册页_拓片图集 512 × 359"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_CLASSROOM_BLACKBOARD__thumbnail.png",
+    "whitebox": "PAGE_CLASSROOM_BLACKBOARD",
+    "unity": "Data/PAGE_CLASSROOM_BLACKBOARD.asset → thumbnail",
+    "spec": "256 × 192",
+    "kind": "缩略图",
+    "source": "册页_拓片图集"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_SPATIAL_STRAIGHT__placementSprite.png",
+    "whitebox": "PAGE_SPATIAL_STRAIGHT",
+    "unity": "Data/PAGE_SPATIAL_STRAIGHT.asset → placementSprite",
+    "spec": "1024 × 768",
+    "kind": "册页",
+    "source": "册页_拓片图集 512 × 359"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_SPATIAL_STRAIGHT__thumbnail.png",
+    "whitebox": "PAGE_SPATIAL_STRAIGHT",
+    "unity": "Data/PAGE_SPATIAL_STRAIGHT.asset → thumbnail",
+    "spec": "256 × 192",
+    "kind": "缩略图",
+    "source": "册页_拓片图集"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_SPATIAL_ELBOW__placementSprite.png",
+    "whitebox": "PAGE_SPATIAL_ELBOW",
+    "unity": "Data/PAGE_SPATIAL_ELBOW.asset → placementSprite",
+    "spec": "1024 × 768",
+    "kind": "册页",
+    "source": "册页_拓片图集 512 × 359"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_SPATIAL_ELBOW__thumbnail.png",
+    "whitebox": "PAGE_SPATIAL_ELBOW",
+    "unity": "Data/PAGE_SPATIAL_ELBOW.asset → thumbnail",
+    "spec": "256 × 192",
+    "kind": "缩略图",
+    "source": "册页_拓片图集"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_CLOCK_WINDOW__placementSprite.png",
+    "whitebox": "PAGE_CLOCK_WINDOW",
+    "unity": "Data/PAGE_CLOCK_WINDOW.asset → placementSprite",
+    "spec": "1024 × 768",
+    "kind": "册页",
+    "source": "册页_拓片图集 512 × 322"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_CLOCK_WINDOW__thumbnail.png",
+    "whitebox": "PAGE_CLOCK_WINDOW",
+    "unity": "Data/PAGE_CLOCK_WINDOW.asset → thumbnail",
+    "spec": "256 × 192",
+    "kind": "缩略图",
+    "source": "册页_拓片图集"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_CLOCK_KEY__placementSprite.png",
+    "whitebox": "PAGE_CLOCK_KEY",
+    "unity": "Data/PAGE_CLOCK_KEY.asset → placementSprite",
+    "spec": "1024 × 768",
+    "kind": "册页",
+    "source": "册页_拓片图集 512 × 322"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_CLOCK_KEY__thumbnail.png",
+    "whitebox": "PAGE_CLOCK_KEY",
+    "unity": "Data/PAGE_CLOCK_KEY.asset → thumbnail",
+    "spec": "256 × 192",
+    "kind": "缩略图",
+    "source": "册页_拓片图集"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_SPATIAL_SERVICE__placementSprite.png",
+    "whitebox": "PAGE_SPATIAL_SERVICE",
+    "unity": "Data/PAGE_SPATIAL_SERVICE.asset → placementSprite",
+    "spec": "1024 × 768",
+    "kind": "册页",
+    "source": "册页_拓片图集 512 × 322"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_SPATIAL_SERVICE__thumbnail.png",
+    "whitebox": "PAGE_SPATIAL_SERVICE",
+    "unity": "Data/PAGE_SPATIAL_SERVICE.asset → thumbnail",
+    "spec": "256 × 192",
+    "kind": "缩略图",
+    "source": "册页_拓片图集"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_RELAY_DOOR__placementSprite.png",
+    "whitebox": "PAGE_RELAY_DOOR",
+    "unity": "Data/PAGE_RELAY_DOOR.asset → placementSprite",
+    "spec": "1024 × 768",
+    "kind": "册页",
+    "source": "册页_拓片图集 512 × 343"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_RELAY_DOOR__thumbnail.png",
+    "whitebox": "PAGE_RELAY_DOOR",
+    "unity": "Data/PAGE_RELAY_DOOR.asset → thumbnail",
+    "spec": "256 × 192",
+    "kind": "缩略图",
+    "source": "册页_拓片图集"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_RELAY_SIGN__placementSprite.png",
+    "whitebox": "PAGE_RELAY_SIGN",
+    "unity": "Data/PAGE_RELAY_SIGN.asset → placementSprite",
+    "spec": "1024 × 768",
+    "kind": "册页",
+    "source": "册页_拓片图集 512 × 343"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_RELAY_SIGN__thumbnail.png",
+    "whitebox": "PAGE_RELAY_SIGN",
+    "unity": "Data/PAGE_RELAY_SIGN.asset → thumbnail",
+    "spec": "256 × 192",
+    "kind": "缩略图",
+    "source": "册页_拓片图集"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_ROOF_WALKWAY__placementSprite.png",
+    "whitebox": "PAGE_ROOF_WALKWAY",
+    "unity": "Data/PAGE_ROOF_WALKWAY.asset → placementSprite",
+    "spec": "1024 × 768",
+    "kind": "册页",
+    "source": "册页_拓片图集 512 × 343"
+  },
+  {
+    "file": "PNG/06_册页/PAGE_ROOF_WALKWAY__thumbnail.png",
+    "whitebox": "PAGE_ROOF_WALKWAY",
+    "unity": "Data/PAGE_ROOF_WALKWAY.asset → thumbnail",
+    "spec": "256 × 192",
+    "kind": "缩略图",
+    "source": "册页_拓片图集"
+  },
+  {
+    "file": "PNG/04_通用UI/BookPanel.png",
+    "whitebox": "BookPanel",
+    "unity": "UI_Root/BookPanel",
+    "spec": "1440 × 840",
+    "kind": "透明图层",
+    "source": "通用UI_面板图集 768 × 377"
+  },
+  {
+    "file": "PNG/04_通用UI/Button__空白底.png",
+    "whitebox": "Button__空白底",
+    "unity": "BookPanel/关闭、使用、册页槽",
+    "spec": "640 × 192",
+    "kind": "透明图层",
+    "source": "通用UI_面板图集 768 × 377"
+  },
+  {
+    "file": "PNG/04_通用UI/HUD_Header.png",
+    "whitebox": "HUD_Header",
+    "unity": "UI_Root/HUD_Header",
+    "spec": "1920 × 125",
+    "kind": "透明图层",
+    "source": "通用UI_面板图集 768 × 330"
+  },
+  {
+    "file": "PNG/04_通用UI/RubbingPanel.png",
+    "whitebox": "RubbingPanel",
+    "unity": "UI_Root/RubbingPanel",
+    "spec": "1440 × 840",
+    "kind": "透明图层",
+    "source": "通用UI_面板图集 768 × 330"
+  },
+  {
+    "file": "PNG/04_通用UI/PageDetail.png",
+    "whitebox": "PageDetail",
+    "unity": "BookPanel/PageDetail",
+    "spec": "640 × 680",
+    "kind": "透明图层",
+    "source": "通用UI_面板图集 768 × 317"
+  },
+  {
+    "file": "PNG/04_通用UI/CoverageTrack.png",
+    "whitebox": "CoverageTrack",
+    "unity": "RubbingPanel/CoverageTrack",
+    "spec": "720 × 48",
+    "kind": "透明图层",
+    "source": "通用UI_面板图集 768 × 317"
+  },
+  {
+    "file": "PNG/03_天台/安全门关闭.png",
+    "whitebox": "安全门关闭",
+    "unity": "RooftopRelay.closedDoor",
+    "spec": "768 × 1024",
+    "kind": "透明图层",
+    "source": "天台_道具结局 512 × 341"
+  },
+  {
+    "file": "PNG/03_天台/安全门向外打开.png",
+    "whitebox": "安全门向外打开",
+    "unity": "RooftopRelay.openDoor",
+    "spec": "768 × 1024",
+    "kind": "透明图层",
+    "source": "天台_道具结局 512 × 341"
+  },
+  {
+    "file": "PNG/03_天台/露出的指示牌.png",
+    "whitebox": "露出的指示牌",
+    "unity": "RooftopRelay.escapePlacementGate",
+    "spec": "512 × 256",
+    "kind": "透明图层",
+    "source": "天台_道具结局 512 × 341"
+  },
+  {
+    "file": "PNG/03_天台/护栏__原位.png",
+    "whitebox": "护栏__原位",
+    "unity": "过去 · 布局 A",
+    "spec": "1024 × 512",
+    "kind": "透明图层",
+    "source": "天台_道具结局 512 × 342"
+  },
+  {
+    "file": "PNG/03_天台/护栏__移开.png",
+    "whitebox": "护栏__移开",
+    "unity": "过去 · 布局 B",
+    "spec": "1024 × 512",
+    "kind": "透明图层",
+    "source": "天台_道具结局 512 × 342"
+  },
+  {
+    "file": "PNG/03_天台/OLD_PHOTO__placementSprite.png",
+    "whitebox": "OLD_PHOTO",
+    "unity": "Data/OLD_PHOTO.asset → placementSprite",
+    "spec": "1024 × 768",
+    "kind": "册页",
+    "source": "天台_道具结局 512 × 342"
+  },
+  {
+    "file": "PNG/03_天台/OLD_PHOTO__thumbnail.png",
+    "whitebox": "OLD_PHOTO",
+    "unity": "Data/OLD_PHOTO.asset → thumbnail",
+    "spec": "256 × 192",
+    "kind": "缩略图",
+    "source": "天台_道具结局"
+  },
+  {
+    "file": "PNG/03_天台/成年山药__照片反光.png",
+    "whitebox": "成年山药__照片反光",
+    "unity": "RooftopRelay.reflection",
+    "spec": "1024 × 768",
+    "kind": "透明图层",
+    "source": "天台_道具结局 512 × 341"
+  },
+  {
+    "file": "PNG/03_天台/山茶推山药过门槛.png",
+    "whitebox": "山茶推山药过门槛",
+    "unity": "ROOF_WALKWAY_REFLECTION",
+    "spec": "1024 × 768",
+    "kind": "透明图层",
+    "source": "天台_道具结局 512 × 341"
+  },
+  {
+    "file": "PNG/03_天台/旧护栏步道__接通.png",
+    "whitebox": "旧护栏步道__接通",
+    "unity": "SpatialPassage.clearExitVisual",
+    "spec": "1024 × 768",
+    "kind": "透明图层",
+    "source": "天台_道具结局 512 × 341"
+  },
+  {
+    "file": "PNG/07_交互道具/黑板本体.png",
+    "whitebox": "黑板本体",
+    "unity": "HOT_黑板粉笔痕迹",
+    "spec": "1024 × 512",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/07_交互道具/粉笔痕迹.png",
+    "whitebox": "粉笔痕迹",
+    "unity": "RubbingTarget / PAGE_CLASSROOM_BLACKBOARD",
+    "spec": "1024 × 512",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/07_交互道具/讲台抽屉__关闭.png",
+    "whitebox": "讲台抽屉__关闭",
+    "unity": "讲台抽屉密码",
+    "spec": "768 × 512",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/07_交互道具/讲台抽屉__打开.png",
+    "whitebox": "讲台抽屉__打开",
+    "unity": "抽屉开启",
+    "spec": "768 × 512",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/07_交互道具/讲台密码锁.png",
+    "whitebox": "讲台密码锁",
+    "unity": "PasswordPanel",
+    "spec": "256 × 256",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/07_交互道具/钟楼纸条.png",
+    "whitebox": "钟楼纸条",
+    "unity": "抽屉开启",
+    "spec": "512 × 384",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/07_交互道具/钟楼校徽.png",
+    "whitebox": "钟楼校徽",
+    "unity": "钟楼侧门",
+    "spec": "256 × 256",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/07_交互道具/封闭观察窗.png",
+    "whitebox": "封闭观察窗",
+    "unity": "RubbingTarget / PAGE_CLOCK_WINDOW",
+    "spec": "768 × 512",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/07_交互道具/钟楼齿轮组.png",
+    "whitebox": "钟楼齿轮组",
+    "unity": "Layout_B",
+    "spec": "1024 × 768",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/07_交互道具/钟面表盘.png",
+    "whitebox": "钟面表盘",
+    "unity": "ClockDial",
+    "spec": "512 × 512",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/07_交互道具/维修平台轮柄.png",
+    "whitebox": "维修平台轮柄",
+    "unity": "转动轮柄，打开检修口",
+    "spec": "384 × 384",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/07_交互道具/检修口盖板__开启.png",
+    "whitebox": "检修口盖板__开启",
+    "unity": "PUZ_SPATIAL_HATCH",
+    "spec": "768 × 512",
+    "kind": "透明图层",
+    "source": "关卡_交互道具 362 × 362"
+  },
+  {
+    "file": "PNG/00_现有菜单/mainmenu__背景.png",
+    "whitebox": "mainmenu",
+    "unity": "Canvas/mainmenu",
+    "spec": "1672 × 941",
+    "kind": "现有素材",
+    "source": "主菜单背景.png"
+  },
+  {
+    "file": "PNG/00_现有菜单/mainmenu__图标图集.png",
+    "whitebox": "mainmenu",
+    "unity": "Canvas/mainmenu",
+    "spec": "3508 × 4961",
+    "kind": "现有素材",
+    "source": "主菜单图标.png"
+  },
+  {
+    "file": "PNG/00_现有菜单/PauseMenu__背景.png",
+    "whitebox": "PauseMenu",
+    "unity": "Canvas/PauseMenu",
+    "spec": "1672 × 941",
+    "kind": "现有素材",
+    "source": "暂停界面背景.png"
+  },
+  {
+    "file": "PNG/00_现有菜单/PauseMenu__图标图集.png",
+    "whitebox": "PauseMenu",
+    "unity": "Canvas/PauseMenu",
+    "spec": "1672 × 941",
+    "kind": "现有素材",
+    "source": "暂停界面图标.png"
+  }
+]

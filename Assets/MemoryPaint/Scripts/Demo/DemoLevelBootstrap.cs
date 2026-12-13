@@ -81,7 +81,7 @@ namespace MemoryPaint
             timeState = gameObject.AddComponent<TimeStateController>(); timeState.Configure(gameMode, background, timeLabel, level.presentColor, level.pastColor);
 
             var footer = DemoUI.Panel(canvas.transform, "HUD_Footer", new Color(0.04f, 0.05f, 0.06f, .94f), Vector2.zero, new Vector2(1, 0), Vector2.zero, new Vector2(0, 115));
-            toast = DemoUI.CreateText(footer.transform, "Q 切换过去/现在 · E 打开画册 · 点击场景热点交互", 21, TextAnchor.MiddleCenter, Color.white);
+            toast = DemoUI.CreateText(footer.transform, "Q 切换过去/现在 · E 打开画册 · ESC 返回/暂停 · 点击热点", 21, TextAnchor.MiddleCenter, Color.white);
             BuildNavigation(footer.transform);
             BuildRubbingOverlay();
             BuildPlacementOverlay();
@@ -232,7 +232,7 @@ namespace MemoryPaint
             UnityEventTools.AddPersistentListener(overlayPuzzle.OnCompleted, overlay.Apply);
             var password = CreatePassword(drawerPuzzle);
             UnityEventTools.AddPersistentListener(drawer.onClick, password.Open);
-            var completion = Step("抽屉开启", "纸条：钟声停下以后，去钟楼看看另一边。第一关完成。", "已记录线索 CL-03，并解锁钟楼");
+            var completion = Step("抽屉开启", "已读钟楼纸条。调查三楼断廊，从侧门进入钟楼。", "已记录线索 CL-03");
             completion.clueIds = new[] { "CL-03" };
             completion.areaId = "CLOCK_TOWER";
             UnityEventTools.AddPersistentListener(drawerPuzzle.OnCompleted, completion.Apply);
@@ -267,21 +267,33 @@ namespace MemoryPaint
             var layoutA = DemoUI.Panel(sceneRoot, "Layout_A", new Color(.1f,.15f,.17f,.55f), new Vector2(.68f,.2f), new Vector2(.95f,.82f), Vector2.zero, Vector2.zero);
             DemoUI.CreateText(layoutA.transform, "布局 A\n齿轮被墙体遮挡", 22, TextAnchor.MiddleCenter, Color.white);
             var layoutB = DemoUI.Panel(sceneRoot, "Layout_B", new Color(.18f,.12f,.08f,.65f), new Vector2(.68f,.2f), new Vector2(.95f,.82f), Vector2.zero, Vector2.zero);
-            DemoUI.CreateText(layoutB.transform, "布局 B\n齿轮与钟面显现", 22, TextAnchor.MiddleCenter, Color.white);
             var layoutLabel = DemoUI.CreateText(DemoUI.Panel(sceneRoot, "LayoutLabel", Color.clear, new Vector2(.72f,.82f), new Vector2(.92f,.95f), Vector2.zero, Vector2.zero).transform, "布局 A", 20, TextAnchor.MiddleCenter, Color.white);
             var layout = gameObject.AddComponent<LayoutSwitchController>(); layout.Configure(layoutA, layoutB, gameMode, layoutLabel);
 
-            var dial = AddHotspot("调整钟面", new Vector2(.72f,.3f), new Vector2(.91f,.54f)); dial.interactable = false;
-            var keyStep = Step("机械装置解锁", "机械装置已解锁。按 F 切换到布局 B，再调整钟面至 17:20。");
-            keyStep.unlockControl = dial;
+            var dial = DemoUI.Panel(layoutB.transform, "拖动校准钟面", new Color(.76f, .68f, .54f),
+                Vector2.one * .5f, Vector2.one * .5f, new Vector2(-110, -110), new Vector2(110, 110));
+            RectTransform MakeHand(string name, Color color, float width, float length)
+            {
+                var hand = (RectTransform)DemoUI.Panel(dial.transform, name, color, Vector2.one * .5f,
+                    Vector2.one * .5f, Vector2.zero, Vector2.zero).transform;
+                hand.pivot = new Vector2(.5f, 0f);
+                hand.anchoredPosition = Vector2.zero;
+                hand.sizeDelta = new Vector2(width, length);
+                hand.GetComponent<Image>().raycastTarget = false;
+                return hand;
+            }
+            var hourHand = MakeHand("时针", new Color(.35f, .19f, .09f), 17f, 62f);
+            var minuteHand = MakeHand("分针", new Color(.12f, .24f, .29f), 11f, 91f);
+            var caption = DemoUI.Panel(dial.transform, "钟面提示", Color.clear, new Vector2(0, 0),
+                new Vector2(1, 0), new Vector2(0, -42f), Vector2.zero);
+            caption.GetComponent<Image>().raycastTarget = false;
+            var status = DemoUI.CreateText(caption.transform, "需机械钥匙", 21, TextAnchor.MiddleCenter, Color.white);
+            status.raycastTarget = false;
+            var keyStep = Step("机械装置解锁", "按 F 切到布局 B，拖动时针与分针，将钟面校准至 17:20。");
             UnityEventTools.AddPersistentListener(keyPuzzle.OnCompleted, keyStep.Apply);
-            var clockDial = dial.gameObject.AddComponent<ClockDial>();
-            clockDial.layout = layout;
-            clockDial.puzzle = dialPuzzle;
-            clockDial.label = dial.GetComponentInChildren<Text>();
-            clockDial.feedback = toast;
-            UnityEventTools.AddPersistentListener(dial.onClick, clockDial.Advance);
-            var completion = Step("钟面校准完成", "纸条字迹与山药一致，天台已解锁。第二关完成。", "已记录 CL-04、CL-05");
+            dial.AddComponent<ClockDial>().Configure(layout, dialPuzzle, keyPuzzle, timeState, gameMode,
+                (RectTransform)dial.transform, hourHand, minuteHand, status);
+            var completion = Step("钟面校准完成", "钟面已校准。前往维修断口，接通通向天台的楼梯。", "已记录 CL-04、CL-05");
             completion.clueIds = new[] { "CL-04", "CL-05" };
             completion.areaId = "ROOFTOP";
             UnityEventTools.AddPersistentListener(dialPuzzle.OnCompleted, completion.Apply);
